@@ -506,3 +506,7 @@ The controller never does more than:
 | `AuthenticationPrincipal`   | `ICurrentUserAccessor`               |
 | `ResponseEntity`            | Controller returns `Task<T>` directly |
 | Service layer               | MediatR Handler                      |
+
+---
+
+**← [Previous: EF Core and LINQ](./04-EF-Core-and-LINQ.md)** • **[Next: Validation and Mapping →](./06-Validation-and-Mapping.md)**

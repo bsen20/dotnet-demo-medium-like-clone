@@ -207,3 +207,7 @@ sequenceDiagram
 | `@Scope("singleton")`      | `AddSingleton`                            |
 | `@Configuration` class     | `ServicesExtensions.cs` extension methods |
 | `@Bean` factory method     | `services.AddScoped<Interface, Impl>()`    |
+
+---
+
+**← [Previous: Pipeline and Middleware](./02-Pipeline-and-Middleware.md)** • **[Next: EF Core and LINQ →](./04-EF-Core-and-LINQ.md)**

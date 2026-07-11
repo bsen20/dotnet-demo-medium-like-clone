@@ -290,3 +290,7 @@ The RealWorld spec expects `Authorization: Token <jwt>` (not the standard `Beare
 | `Filter` / `HandlerInterceptor` | Middleware                               |
 | `SecurityFilterChain`         | `app.UseAuthentication()` + JWT config    |
 | `DispatcherServlet`           | `app.UseMvc()`                            |
+
+---
+
+**← [Previous: Architecture and Vertical Slices](./01-Architecture-and-Vertical-Slices.md)** • **[Next: Dependency Injection →](./03-Dependency-Injection.md)**

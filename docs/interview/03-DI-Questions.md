@@ -23,3 +23,7 @@
 
 6. **How would you replace the hardcoded JWT signing key with a configuration-driven approach?**
    > Register `IConfiguration` and read `builder.Configuration["Jwt:SigningKey"]` in `ServicesExtensions.cs`. Use environment variables via `appsettings.json` or Azure Key Vault.
+
+---
+
+**← [Previous: Middleware Questions](./02-Middleware-Questions.md)** • **[Next: EF Core & LINQ Questions →](./04-EFCore-Questions.md)**

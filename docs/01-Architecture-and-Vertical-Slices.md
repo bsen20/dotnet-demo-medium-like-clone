@@ -317,3 +317,7 @@ The `Infrastructure/` folder (`src/Conduit/Infrastructure/`) holds cross-cutting
 | `Errors/RestException.cs`     | Custom exception with HTTP status code                       |
 | `Security/JwtTokenGenerator.cs` | Creates JWT tokens                                          |
 | `Security/PasswordHasher.cs`  | Hashes passwords with HMACSHA512                             |
+
+---
+
+**← [Back to README](./README.md)** • **[Next: Pipeline and Middleware →](./02-Pipeline-and-Middleware.md)**

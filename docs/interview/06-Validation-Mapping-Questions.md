@@ -23,3 +23,7 @@
 
 6. **How would you add cross-field validation (e.g., "start date must be before end date") with FluentValidation?**
    > Use `RuleFor(x => x.StartDate).LessThan(x => x.EndDate)`. FluentValidation supports cross-property validation directly in the `AbstractValidator<T>` class. You can also use `.Must()` for custom validation logic.
+
+---
+
+**← [Previous: CQRS Questions](./05-CQRS-Questions.md)** • **[Next: Security Questions →](./07-Security-Questions.md)**

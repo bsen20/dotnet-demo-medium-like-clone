@@ -150,3 +150,7 @@ curl -X POST http://localhost:5000/articles \
 ```
 
 Watch the console as each request flows through — every middleware, behavior, and SQL query will appear in real time.
+
+---
+
+**← [Back to Documentation Home](../README.md)** • **[Next: API Endpoint Map →](./api-endpoint-map.md)**

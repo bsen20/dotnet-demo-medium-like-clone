@@ -502,3 +502,7 @@ sequenceDiagram
 | `UsernamePasswordAuthenticationToken` | JWT `ClaimsPrincipal`                      |
 | `.antMatcher("/api/**").permitAll()` | No `[Authorize]` on public endpoints       |
 | `JwtTokenProvider` (custom)          | `JwtTokenGenerator`                        |
+
+---
+
+**← [Previous: Validation and Mapping](./06-Validation-and-Mapping.md)** • **[Back to README →](./README.md)**

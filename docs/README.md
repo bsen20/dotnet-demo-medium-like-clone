@@ -54,6 +54,11 @@ This suite is intended for developers coming from **Java/Spring/Hibernate** who 
 | 6  | [Validation and Mapping](./06-Validation-and-Mapping.md)                    | FluentValidation pipeline behavior, AutoMapper profiles        |
 | 7  | [Security and JWT](./07-Security-and-JWT.md)                                | Token generation, validation, `ICurrentUserAccessor`           |
 |    | [Interview Questions](./interview/)                                          | Deep-dive questions to test your understanding                 |
+|    | **Extra**                                                                   |                                                                 |
+| E1 | [Trace a Request Live](./extra/trace-a-request-live.md)                     | Instrumented logging guide to watch every pipeline stage        |
+| E2 | [API Endpoint Map](./extra/api-endpoint-map.md)                             | Every endpoint mapped to controller, handler, SQL              |
+| E3 | [Java ↔ .NET Cheatsheet](./extra/java-dotnet-cheatsheet.md)                 | 50+ concept translations with code references                  |
+| E4 | [Architecture Decisions](./extra/architecture-decisions.md)                 | Why each library was chosen (ADR format)                       |
 
 ### Quick Start Reading Order
 

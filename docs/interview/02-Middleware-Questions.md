@@ -23,3 +23,7 @@
 
 6. **Why does the JWT middleware use `OnMessageReceived` instead of the default `Bearer` scheme?**
    > The RealWorld API spec requires `Authorization: Token <jwt>` (with "Token" prefix, not "Bearer"). The `OnMessageReceived` event intercepts the header, strips the "Token " prefix, and sets `context.Token` so the standard JWT middleware can validate the token.
+
+---
+
+**← [Previous: Architecture Questions](./01-Architecture-Questions.md)** • **[Next: Dependency Injection Questions →](./03-DI-Questions.md)**

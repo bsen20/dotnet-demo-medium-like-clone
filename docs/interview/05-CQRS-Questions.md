@@ -23,3 +23,7 @@
 
 6. **Can you create a custom MediatR pipeline behavior? What would you implement and how?**
    > Implement `IPipelineBehavior<TRequest, TResponse>` with a `Handle` method that calls `await next()`. Register it in DI. Examples: logging behavior (log request/response), caching behavior (return cached response for queries), audit behavior (log who changed what). Register with `services.AddTransient(typeof(IPipelineBehavior<,>), typeof(MyBehavior<,>))`.
+
+---
+
+**← [Previous: EF Core Questions](./04-EFCore-Questions.md)** • **[Next: Validation & Mapping Questions →](./06-Validation-Mapping-Questions.md)**

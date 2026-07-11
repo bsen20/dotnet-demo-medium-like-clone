@@ -282,3 +282,7 @@ Every RealWorld API endpoint mapped to its exact controller, handler, validator,
 | POST | /profiles/:username/follow | Yes | `Followers/FollowersController.cs` | `Followers/Add.cs` |
 | DELETE | /profiles/:username/follow | Yes | `Followers/FollowersController.cs` | `Followers/Delete.cs` |
 | GET | /tags | No | `Tags/TagsController.cs` | `Tags/List.cs` |
+
+---
+
+**← [Previous: Trace a Request Live](./trace-a-request-live.md)** • **[Next: Java ↔ .NET Cheatsheet →](./java-dotnet-cheatsheet.md)**

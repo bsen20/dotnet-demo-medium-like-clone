@@ -26,3 +26,7 @@
 
 7. **How does this project handle password storage securely?**
    > It uses HMACSHA512 with a per-user random salt (GUID bytes). The salt is stored alongside the hash in the `Person` entity. While this is better than plain text, a proper password hashing algorithm (bcrypt, PBKDF2, Argon2) would be more secure in production.
+
+---
+
+**← [Previous: Validation & Mapping Questions](./06-Validation-Mapping-Questions.md)** • **[Back to Interview Index →](./README.md)**

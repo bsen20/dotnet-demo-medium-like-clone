@@ -267,3 +267,7 @@ options.Events = new JwtBearerEvents
 | Serilog | 4.3.0 | Structured logging | ADR-6 |
 | Swashbuckle (Swagger) | 9.0.6 | API documentation | |
 | JWT Bearer | 10.0.2 | Authentication | ADR-8 |
+
+---
+
+**← [Previous: Java ↔ .NET Cheatsheet](./java-dotnet-cheatsheet.md)** • **[Back to Documentation Home →](../README.md)**

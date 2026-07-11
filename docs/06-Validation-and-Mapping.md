@@ -322,3 +322,7 @@ The `IMapper` is injected via constructor. After mapping, `Token` is set separat
 | `ModelMapper` / `MapStruct`       | AutoMapper                             |
 | `@Mapper(componentModel = "spring")` | `MappingProfile : Profile`         |
 | `@ExceptionHandler(MethodArgumentNotValidException.class)` | `ErrorHandlingMiddleware` catch |
+
+---
+
+**← [Previous: CQRS and API Endpoint Flows](./05-CQRS-and-API-Endpoint-Flows.md)** • **[Next: Security and JWT →](./07-Security-and-JWT.md)**

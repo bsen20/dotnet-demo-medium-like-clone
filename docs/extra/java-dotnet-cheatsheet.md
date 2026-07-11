@@ -216,3 +216,7 @@ Fifty+ concept translations from the Java ecosystem to this codebase, organized 
 | **Config** | `application.properties` / YAML | `appsettings.json` / env vars / CLI args |
 | **Logging** | Logback / Log4j | `ILogger<T>` (built-in abstraction) |
 | **Serialization** | Jackson | `System.Text.Json` (built-in) |
+
+---
+
+**← [Previous: API Endpoint Map](./api-endpoint-map.md)** • **[Next: Architecture Decisions →](./architecture-decisions.md)**

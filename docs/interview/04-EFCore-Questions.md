@@ -26,3 +26,7 @@
 
 7. **Explain the `GetAllData()` extension method pattern. When would you use this vs. ad-hoc `.Include()` calls?**
    > `GetAllData()` is a reusable extension on `DbSet<Article>` that always includes the same related data (Author, Favorites, Tags). It prevents repeating the same `.Include()` chains across multiple handlers. Use this pattern when a set of entities always needs the same related data loaded. For query-specific needs, use ad-hoc `.Include()`.
+
+---
+
+**← [Previous: DI Questions](./03-DI-Questions.md)** • **[Next: CQRS Questions →](./05-CQRS-Questions.md)**

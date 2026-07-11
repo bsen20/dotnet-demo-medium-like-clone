@@ -23,3 +23,7 @@
 
 6. **How does vertical slicing affect testing compared to layered architecture?**
    > It simplifies testing because each feature is self-contained. You test `Create.Handler` directly without needing to mock a service layer. Integration tests can target a single feature folder. In layered architecture, you often mock multiple layers (controller → service → repository), creating more test infrastructure.
+
+---
+
+**← [Back to Interview Index](./README.md)** • **[Next: Pipeline & Middleware Questions →](./02-Middleware-Questions.md)**

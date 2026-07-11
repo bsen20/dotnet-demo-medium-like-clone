@@ -358,3 +358,7 @@ using (var scope = app.Services.CreateScope())
 ```
 
 `EnsureCreated()` is like Hibernate's `ddl-auto: create` — it creates the schema if it does not exist. In production you would use EF Core migrations (`dotnet ef migrations add`) instead.
+
+---
+
+**← [Previous: Dependency Injection](./03-Dependency-Injection.md)** • **[Next: CQRS and API Endpoint Flows →](./05-CQRS-and-API-Endpoint-Flows.md)**
